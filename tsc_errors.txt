@@ -1,0 +1,21 @@
+﻿src/components/sidebar/AiSidebar.tsx(51,52): error TS1127: Invalid character.
+src/components/sidebar/AiSidebar.tsx(51,121): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/sidebar/AiSidebar.tsx(51,122): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/sidebar/AiSidebar.tsx(53,32): error TS1127: Invalid character.
+src/components/sidebar/AiSidebar.tsx(57,20): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/sidebar/AiSidebar.tsx(58,15): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/sidebar/AiSidebar.tsx(63,6): error TS1005: ';' expected.
+src/components/sidebar/AiSidebar.tsx(64,9): error TS1128: Declaration or statement expected.
+src/components/sidebar/AiSidebar.tsx(76,7): error TS1128: Declaration or statement expected.
+src/components/sidebar/AiSidebar.tsx(98,5): error TS1128: Declaration or statement expected.
+src/components/sidebar/AiSidebar.tsx(99,3): error TS1109: Expression expected.
+src/components/sidebar/AiSidebar.tsx(100,1): error TS1128: Declaration or statement expected.
+src/components/sidebar/HistorySidebar.tsx(83,44): error TS1127: Invalid character.
+src/components/sidebar/HistorySidebar.tsx(87,24): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/sidebar/HistorySidebar.tsx(88,15): error TS1382: Unexpected token. Did you mean `{'>'}` or `&gt;`?
+src/components/sidebar/HistorySidebar.tsx(94,19): error TS17002: Expected corresponding JSX closing tag for 'div'.
+src/components/sidebar/HistorySidebar.tsx(96,12): error TS1381: Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+src/components/sidebar/HistorySidebar.tsx(98,11): error TS17015: Expected corresponding closing tag for JSX fragment.
+src/components/sidebar/HistorySidebar.tsx(139,5): error TS1128: Declaration or statement expected.
+src/components/sidebar/HistorySidebar.tsx(139,7): error TS1109: Expression expected.
+src/components/sidebar/HistorySidebar.tsx(140,3): error TS1109: Expression expected.

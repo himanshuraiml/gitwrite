@@ -1,0 +1,40 @@
+name: Generate PDF via Pandoc
+
+on:
+  push:
+    paths:
+      - '**.md'
+  workflow_dispatch:
+    inputs:
+      filename:
+        description: 'Target markdown file to compile'
+        required: true
+        default: 'draft.md'
+      template:
+        description: 'Academic template (ieee | acm | neurips | springer)'
+        required: false
+        default: 'ieee'
+
+jobs:
+  build-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate PDF via Pandoc
+        uses: docker://pandoc/latex:latest
+        with:
+          args: >-
+            --pdf-engine=xelatex
+            --citeproc
+            -V geometry:margin=1in
+            -M template=${{ github.event.inputs.template || 'ieee' }}
+            ${{ github.event.inputs.filename || 'draft.md' }}
+            -o output.pdf
+
+      - name: Upload PDF Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Scholarly-PDF-${{ github.event.inputs.template || 'ieee' }}
+          path: output.pdf
+          retention-days: 14
